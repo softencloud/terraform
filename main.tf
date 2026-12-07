@@ -89,9 +89,9 @@ resource "aws_instance" "web" {
                apt-get install -y nginx
                mkdir -p /tmp/git
                cd /tmp/git
-               git clone https://github.com/askkrishnaprasad/TerraformProject.git
-               cp TerraformProject/index.nginx-debian.html /var/www/html/index.nginx-debian.html
-               cp TerraformProject/index.nginx-debian.html /var/www/html/index.html
+               git clone https://github.com/softencloud/terraform.git
+               cp terraform/index.nginx-debian.html /var/www/html/index.nginx-debian.html
+               cp terraform/index.nginx-debian.html /var/www/html/index.html
                systemctl start nginx
                EOF
   tags = {
